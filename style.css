@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Lilita+One&display=swap');
 * {
     margin: 0;
     padding: 0;
@@ -774,4 +775,531 @@ rgba(255, 245, 230, 0.65)
     align-items: center;
     padding: 0;
     line-height: 1;
+}
+.visca {
+    color: #004D98;
+    font-weight: 700;
+}
+
+.barca {
+    color: #A50044;
+    font-weight: 700;
+}
+#letterButton {
+    background: #ff8c00;
+    color: white;
+    border: 1px solid #e07800;
+}
+
+#letterButton:hover {
+    background: #e07800;
+}
+/* NAUGHTYFY WRAPPED */
+
+.wrapped-screen {
+    display: none;
+    min-height: 100vh;
+    padding: 60px 20px;
+   background: linear-gradient(135deg, #061A12, #0B2D1B, #102A20);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.wrapped-content {
+    max-width: 650px;
+    width: 90%;
+    padding: 65px 35px;
+    background: rgba(20, 15, 35, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 24px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.wrapped-eyebrow {
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.wrapped-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 9vw, 82px);
+    line-height: 1.05;
+    margin-bottom: 25px;
+}
+
+.wrapped-intro {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+#wrappedStartButton {
+    padding: 14px 32px;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: #9b3fc0;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+#wrappedStartButton:hover {
+    transform: scale(1.06);
+}
+.wrapped-screen {
+    animation: wrappedEntrance 0.8s ease;
+}
+
+@keyframes wrappedEntrance {
+    from {
+        opacity: 0;
+        transform: scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+/* NAUGHTYFY BRANDING */
+
+.naughtyfy-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: clamp(25px, 5vw, 38px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    margin-bottom: 8px;
+}
+
+.naughtyfy-icon {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #1ed760;
+    color: #111;
+    font-size: 27px;
+}
+
+.naughtyfy-tagline {
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    opacity: 0.85;
+}
+
+.wrapped-divider {
+    width: 55px;
+    height: 4px;
+    background: #1ed760;
+    margin: 0 auto 30px;
+    border-radius: 5px;
+}
+
+.wrapped-content h1 {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 800;
+    letter-spacing: -3px;
+    font-size: clamp(48px, 9vw, 85px);
+    line-height: 0.98;
+    margin: 20px 0 30px;
+    text-transform: uppercase;
+}
+
+.wrapped-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+/* NAUGHTYFY STATISTICS */
+
+.wrapped-stats {
+    display: none;
+    margin-top: 45px;
+    animation: statsReveal 0.8s ease;
+}
+
+.stats-eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.wrapped-stats h2 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: clamp(65px, 13vw, 120px);
+    font-weight: 900;
+    letter-spacing: -5px;
+    line-height: 1;
+    color: #1ed760;
+    margin: 15px 0;
+    overflow-wrap: anywhere;
+}
+
+.stats-label {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 6px;
+}
+
+.stats-description {
+    font-size: 18px;
+    margin: 25px 0 35px;
+}
+
+#nextWrappedButton {
+    padding: 14px 35px;
+    border: none;
+    border-radius: 30px;
+    background: #1ed760;
+    color: #111;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+#nextWrappedButton:hover {
+    transform: scale(1.06);
+}
+
+@keyframes statsReveal {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* MOST CALLED NAME QUIZ */
+
+#nameQuiz {
+    display: none;
+    margin-top: 40px;
+    animation: statsReveal 0.8s ease;
+}
+
+.quiz-heading {
+    font-family: 'DM Sans', sans-serif;
+    font-size: clamp(30px, 6vw, 48px);
+    font-weight: 800;
+    line-height: 1.1;
+    margin: 25px 0 35px;
+}
+
+.name-options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.name-option {
+    padding: 18px;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    font-size: 22px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.name-option:hover {
+    background: white;
+    color: #9b3fc0;
+    transform: scale(1.04);
+}
+
+.name-option:disabled {
+    cursor: default;
+    opacity: 0.7;
+}
+
+#quizFeedback {
+    font-size: 22px;
+    font-weight: 800;
+    margin: 30px 0;
+    min-height: 30px;
+}
+
+#revealNamesButton {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #1ed760;
+    color: #111;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+}
+/* TOP 5 NICKNAMES REVEAL */
+
+#topNamesReveal {
+    margin-top: 40px;
+    animation: statsReveal 0.8s ease;
+}
+
+.nickname-card {
+    margin: 35px auto;
+    padding: 55px 20px;
+    max-width: 480px;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #ff006e, #8338ec);
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+}
+
+#nicknameRank {
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+#nicknameName {
+    font-family: 'DM Sans', sans-serif;
+    font-size: clamp(55px, 12vw, 90px);
+    font-weight: 900;
+    letter-spacing: -4px;
+    line-height: 1;
+    overflow-wrap: anywhere;
+}
+
+#nextNicknameButton {
+    padding: 15px 35px;
+    border: none;
+    border-radius: 30px;
+    background: #1ed760;
+    color: #111;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+#nextNicknameButton:hover {
+    transform: scale(1.06);
+}
+
+/* Name entrance animation */
+
+.nickname-pop {
+    animation: nicknamePop 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes nicknamePop {
+    0% {
+        opacity: 0;
+        transform: scale(0.5) rotate(-5deg);
+    }
+    70% {
+        opacity: 1;
+        transform: scale(1.08) rotate(2deg);
+    }
+    100% {
+        transform: scale(1) rotate(0);
+    }
+}/* FINAL NICKNAME LEADERBOARD */
+
+#finalLeaderboard {
+    margin-top: 40px;
+    animation: statsReveal 0.9s ease;
+}
+
+.leaderboard-list {
+    max-width: 480px;
+    margin: 35px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.leaderboard-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 20px 25px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: white;
+    text-align: left;
+}
+
+.leaderboard-rank {
+    font-size: 18px;
+    font-weight: 800;
+    opacity: 0.7;
+    min-width: 35px;
+}
+
+.leaderboard-name {
+    font-size: 21px;
+    font-weight: 700;
+}
+
+/* ANU — THE CHAMPION */
+
+.leaderboard-item.champion {
+    background: linear-gradient(120deg, #f9d423, #f5a623);
+    color: #172313;
+    border: 2px solid #ffe58a;
+    padding: 28px 25px;
+    transform: scale(1.04);
+    box-shadow: 0 0 35px rgba(249, 212, 35, 0.25);
+}
+
+.champion .leaderboard-rank {
+    opacity: 1;
+    font-size: 23px;
+}
+
+.champion .leaderboard-name {
+    font-size: 30px;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.crown {
+    font-size: 30px;
+    animation: crownFloat 2s ease-in-out infinite;
+}
+
+@keyframes crownFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-7px);
+    }
+}
+/* HER NAUGHTYFY — THINKING EMOJIS */
+
+#herWrappedIntro {
+    margin-top: 40px;
+    animation: statsReveal 0.8s ease;
+}
+
+.thinking-emojis {
+    font-size: 52px;
+    margin: 35px 0;
+    letter-spacing: 12px;
+    animation: thinkingFloat 2s ease-in-out infinite;
+}
+
+@keyframes thinkingFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-3deg);
+    }
+    50% {
+        transform: translateY(-12px) rotate(3deg);
+    }
+}
+/* PLAYFUL WRAPPED — NEW CHAPTER */
+
+.playful-slide {
+    font-family: 'Fredoka', sans-serif;
+    color: #ffffff;
+    text-align: center;
+}
+
+.playful-heading {
+    font-family: 'Lilita One', sans-serif;
+    font-size: clamp(42px, 9vw, 76px);
+    line-height: 1;
+}
+
+.playful-handwriting {
+    font-family: 'Caveat', cursive;
+    font-size: 26px;
+}
+
+.playful-pink {
+    background: linear-gradient(135deg, #ffb3d9, #ff75b7);
+}
+
+.playful-purple {
+    background: linear-gradient(135deg, #c9a7ff, #9470ff);
+}
+
+.playful-orange {
+    background: linear-gradient(135deg, #ffc078, #ff873d);
+}
+
+.playful-yellow {
+    background: linear-gradient(135deg, #fff0a6, #ffd65a);
+}
+
+.playful-blue {
+    background: linear-gradient(135deg, #a8e6ff, #65caff);
+}
+/* PLAYFUL CHAPTER BUTTON */
+
+.playful-button {
+    padding: 15px 32px;
+    border: none;
+    border-radius: 30px;
+    background: #ff75b7;
+    color: #24152f;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 6px 0 #d94b91;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.playful-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 0 #d94b91;
+}
+
+.playful-button:active {
+    transform: translateY(2px);
+    box-shadow: 0 3px 0 #d94b91;
+}
+/* INSIDE JOKE STICKER CARD */
+
+.inside-joke-card {
+    max-width: 500px;
+    min-height: 260px;
+    margin: 40px auto;
+    padding: 45px 25px;
+    border-radius: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+    transform: rotate(-2deg);
+}
+
+.inside-joke-card .playful-heading {
+    color: #24152f;
+    font-size: clamp(38px, 8vw, 65px);
+}
+
+#insideJokeRank {
+    color: white;
+    font-size: 28px;
 }
